@@ -1,0 +1,9 @@
+@reference "tailwindcss";
+
+html {
+  font-family: "Inter", sans-serif;
+}
+
+.section-wrapper {
+  @apply max-w-6xl mx-auto;
+}
