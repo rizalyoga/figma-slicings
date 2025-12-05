@@ -24,6 +24,11 @@ const HeroSection = () => {
           <img src={HeroIllustration} alt="ilustration-hero" />
         </div>
       </div>
+      <div className="dots flex justify-center items-center gap-2">
+        <div className="h-2.5 w-2.5 bg-primary rounded-full hover:border-2 hover:border-neutral-grey-blue"></div>
+        <div className="h-2.5 w-2.5 bg-tint-4 rounded-full hover:border-2 hover:border-neutral-grey-blue"></div>
+        <div className="h-2.5 w-2.5 bg-tint-4 rounded-full hover:border-2 hover:border-neutral-grey-blue"></div>
+      </div>
     </section>
   );
 };
